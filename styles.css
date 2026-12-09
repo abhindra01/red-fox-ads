@@ -1843,7 +1843,8 @@ textarea {
 
 /* Responsive */
 @media (max-width: 1120px) {
-  .services-grid-8 {
+  .services-grid-8,
+  .live-ads-grid {
     grid-template-columns: repeat(2, 1fr);
   }
 }
@@ -1855,8 +1856,8 @@ textarea {
 
 .live-ads-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 2rem;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.4rem;
 }
 
 .live-ad-card {
