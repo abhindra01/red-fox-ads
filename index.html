@@ -1,0 +1,1102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Red Fox Ads &amp; IT Solution — Performance Marketing, Advertising &amp; Technology</title>
+  <meta name="description" content="Red Fox Ads & IT Solution (a division of MEYTRIA TECHNOWAVE PRIVATE LIMITED) delivers performance marketing, high-ROI advertising, AI automation, and scalable IT solutions." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Custom Cursor Glow (Desktop) -->
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#hero" class="brand" aria-label="Red Fox Ads Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M6 10L17 18L24 14L31 18L42 10L39 27L24 41L9 27L6 10Z" fill="url(#foxGrad)" />
+            <path d="M9 27L24 41L19 25L9 27Z" fill="#B81D0A" />
+            <path d="M39 27L24 41L29 25L39 27Z" fill="#D92910" />
+            <path d="M17 18L24 14L31 18L29 25L24 29L19 25L17 18Z" fill="#FF7340" fill-opacity="0.9" />
+            <circle cx="18.5" cy="22.5" r="1.7" fill="#0B0B0E" />
+            <circle cx="29.5" cy="22.5" r="1.7" fill="#0B0B0E" />
+            <path d="M22 33L24 35.5L26 33H22Z" fill="#0B0B0E" />
+            <defs>
+              <linearGradient id="foxGrad" x1="6" y1="10" x2="42" y2="41" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#FF5A2C" />
+                <stop offset="1" stop-color="#E62410" />
+              </linearGradient>
+            </defs>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">RED FOX</span>
+          <span class="brand-tag">ADS &amp; IT</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#suite">Growth Suite</a>
+        <a href="#live-ads">Live Ads</a>
+        <a href="#services">Services</a>
+        <a href="#work">Selected Works</a>
+        <a href="#process">Process</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#contact" class="btn btn-primary btn-sm">Build a Similar Solution</a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer -->
+    <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+      <a href="#suite" class="drawer-link">Growth Suite</a>
+      <a href="#live-ads" class="drawer-link">Live Ads</a>
+      <a href="#services" class="drawer-link">Services</a>
+      <a href="#work" class="drawer-link">Selected Works</a>
+      <a href="#process" class="drawer-link">Process</a>
+      <a href="#tech" class="drawer-link">Tech Stack</a>
+      <a href="#contact" class="drawer-link">Contact</a>
+      <a href="#contact" class="btn btn-primary drawer-cta">Build a Similar Solution</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+      <div class="hero-bg" aria-hidden="true">
+        <canvas id="heroBg3D" class="hero-bg-3d"></canvas>
+        <div class="hero-orb hero-orb-1"></div>
+        <div class="hero-orb hero-orb-2"></div>
+        <div class="hero-grid-3d"></div>
+      </div>
+
+      <div class="container hero-container">
+        <div class="hero-content">
+          <div class="status-pill reveal">
+            <span class="pulse-dot"></span>
+            <span>RED FOX ADS &amp; IT SOLUTION • A MEYTRIA TECHNOWAVE DIVISION</span>
+          </div>
+
+          <h1 class="hero-title reveal">
+            Performance Marketing.<br />
+            <span class="text-gradient">High-ROI Advertising</span><br />
+            &amp; IT Solutions.
+          </h1>
+
+          <p class="hero-subtitle reveal">
+            <strong>Red Fox Ads &amp; IT Solution</strong> is our specialized growth and engineering division dedicated to brand amplification, Meta &amp; Google Ads optimization, CRM lead automation, and scalable digital infrastructure.
+          </p>
+
+          <div class="hero-ctas reveal">
+            <a href="#suite" class="btn btn-primary btn-lg">
+              Explore Growth Suite
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+            <a href="#services" class="btn btn-ghost btn-lg">Explore All 8 Services</a>
+          </div>
+        </div>
+
+        <!-- Hero 3D Interactive Stage -->
+        <div class="hero-visual reveal">
+          <div class="fox-showcase-card tilt-3d" data-tilt-max="7">
+            <div class="showcase-top layer-3d-sm">
+              <span class="mono-label">RED FOX 3D GROWTH ENGINE</span>
+              <span class="badge-live">● DRAG TO ROTATE 3D</span>
+            </div>
+
+            <div class="fox-emblem-stage">
+              <canvas id="foxCanvas3D" class="fox-canvas-3d" aria-label="Interactive 3D Red Fox Network"></canvas>
+              <svg class="hero-fox-svg layer-3d-lg" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M28 42L74 78L100 62L126 78L172 42L158 112L100 170L42 112L28 42Z" fill="url(#heroFox1)" />
+                <path d="M42 112L100 170L79 104L42 112Z" fill="#9E1708" />
+                <path d="M158 112L100 170L121 104L158 112Z" fill="#CC240E" />
+                <path d="M74 78L100 62L126 78L121 104L100 124L79 104L74 78Z" fill="url(#heroFox2)" />
+                <path d="M28 42L74 78L52 94L28 42Z" fill="#FF7C4D" fill-opacity="0.45" />
+                <path d="M172 42L126 78L148 94L172 42Z" fill="#FF7C4D" fill-opacity="0.35" />
+                <path d="M71 96L85 102L74 107L71 96Z" fill="#0A0A0D" />
+                <path d="M129 96L115 102L126 107L129 96Z" fill="#0A0A0D" />
+                <path d="M91 138L100 149L109 138H91Z" fill="#0A0A0D" />
+                <defs>
+                  <linearGradient id="heroFox1" x1="28" y1="42" x2="172" y2="170" gradientUnits="userSpaceOnUse">
+                    <stop stop-color="#FF6230" />
+                    <stop offset="0.55" stop-color="#FF3314" />
+                    <stop offset="1" stop-color="#B81607" />
+                  </linearGradient>
+                  <linearGradient id="heroFox2" x1="100" y1="62" x2="100" y2="124" gradientUnits="userSpaceOnUse">
+                    <stop stop-color="#FF9B66" />
+                    <stop offset="1" stop-color="#FF471F" />
+                  </linearGradient>
+                </defs>
+              </svg>
+            </div>
+
+            <div class="showcase-metrics layer-3d-md">
+              <div class="mini-metric">
+                <span class="mini-label">LEAD VOLUME</span>
+                <span class="mini-value">+220%</span>
+                <span class="mini-trend up">Qualified Leads</span>
+              </div>
+              <div class="mini-metric">
+                <span class="mini-label">CONVERSION</span>
+                <span class="mini-value">3.4x</span>
+                <span class="mini-trend up">Funnel Lift</span>
+              </div>
+              <div class="mini-metric">
+                <span class="mini-label">RELIABILITY</span>
+                <span class="mini-value">99.99%</span>
+                <span class="mini-trend">Cloud Scale</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- KPI Strip -->
+      <div class="container">
+        <div class="kpi-strip reveal">
+          <div class="kpi-item">
+            <span class="kpi-number" data-target="220" data-prefix="+" data-suffix="%">0</span>
+            <span class="kpi-label">Qualified Lead Volume Lift</span>
+          </div>
+          <div class="kpi-item">
+            <span class="kpi-number" data-target="8" data-suffix="">0</span>
+            <span class="kpi-label">Core Tech &amp; Growth Capabilities</span>
+          </div>
+          <div class="kpi-item">
+            <span class="kpi-number" data-target="3.4" data-decimals="1" data-suffix="x">0</span>
+            <span class="kpi-label">Conversion Rate Increase</span>
+          </div>
+          <div class="kpi-item">
+            <span class="kpi-number" data-target="14000" data-suffix="+">0</span>
+            <span class="kpi-label">Automation Hours Saved</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Capability Marquee -->
+    <section class="marquee-section" aria-label="Core Solutions">
+      <div class="marquee-track">
+        <div class="marquee-group">
+          <span>PERFORMANCE MARKETING</span><span class="dot">◆</span>
+          <span>META &amp; GOOGLE ADS</span><span class="dot">◆</span>
+          <span>AI &amp; MACHINE LEARNING</span><span class="dot">◆</span>
+          <span>SAAS ARCHITECTURE</span><span class="dot">◆</span>
+          <span>CRM AUTOMATION</span><span class="dot">◆</span>
+          <span>FULL-FUNNEL ATTRIBUTION</span><span class="dot">◆</span>
+          <span>BRANDING &amp; CREATIVE</span><span class="dot">◆</span>
+          <span>ENTERPRISE IT SOLUTIONS</span><span class="dot">◆</span>
+        </div>
+        <div class="marquee-group" aria-hidden="true">
+          <span>PERFORMANCE MARKETING</span><span class="dot">◆</span>
+          <span>META &amp; GOOGLE ADS</span><span class="dot">◆</span>
+          <span>AI &amp; MACHINE LEARNING</span><span class="dot">◆</span>
+          <span>SAAS ARCHITECTURE</span><span class="dot">◆</span>
+          <span>CRM AUTOMATION</span><span class="dot">◆</span>
+          <span>FULL-FUNNEL ATTRIBUTION</span><span class="dot">◆</span>
+          <span>BRANDING &amp; CREATIVE</span><span class="dot">◆</span>
+          <span>ENTERPRISE IT SOLUTIONS</span><span class="dot">◆</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Flagship Solution Spotlight: Red Fox Growth & Performance Suite -->
+    <section class="section suite-section" id="suite">
+      <div class="container">
+        <div class="suite-card reveal">
+          <div class="suite-left">
+            <div class="suite-badges">
+              <span class="suite-badge-primary">FLAGSHIP SOLUTION</span>
+              <span class="suite-badge-mono">MEDIA &amp; ADVERTISING</span>
+            </div>
+
+            <h2 class="suite-title">Red Fox Growth &amp; Performance Suite</h2>
+            <p class="suite-tagline">Performance Marketing, High-ROI Advertising &amp; IT Solutions</p>
+
+            <div class="suite-block">
+              <span class="suite-label">EXECUTIVE SUMMARY</span>
+              <p class="suite-summary">
+                High-precision digital marketing infrastructure optimizing Meta Ads, Google Ads, programmatic bidding, and CRM automated lead routing for scaling enterprises.
+              </p>
+            </div>
+
+            <div class="suite-block">
+              <span class="suite-label">KEY FEATURES &amp; DELIVERABLES</span>
+              <ul class="suite-checklist">
+                <li><span class="check-icon" aria-hidden="true">✓</span>Automated Ad Campaign Manager</li>
+                <li><span class="check-icon" aria-hidden="true">✓</span>Meta &amp; Google API Integration</li>
+                <li><span class="check-icon" aria-hidden="true">✓</span>Real-time Lead Scoring</li>
+                <li><span class="check-icon" aria-hidden="true">✓</span>Full-funnel Attribution Engine</li>
+              </ul>
+            </div>
+
+            <div class="suite-block">
+              <span class="suite-label">TECHNOLOGIES DEPLOYED</span>
+              <div class="tech-pills">
+                <span class="tech-pill">Meta Marketing API</span>
+                <span class="tech-pill">Google Ads API</span>
+                <span class="tech-pill">Node.js</span>
+                <span class="tech-pill">React</span>
+              </div>
+            </div>
+
+            <div class="suite-actions">
+              <a href="#contact" class="btn btn-primary btn-lg" data-prefill="Digital Marketing & Advertising Solutions">
+                Build a Similar Solution →
+              </a>
+            </div>
+          </div>
+
+          <div class="suite-right">
+            <div class="suite-telemetry-panel">
+              <div class="panel-header">
+                <span class="mono-label">SUITE TELEMETRY // LIVE PIPELINE</span>
+                <span class="badge-live">+220% LEAD VOLUME</span>
+              </div>
+
+              <div class="pipeline-steps">
+                <div class="pipe-node">
+                  <div class="pipe-head">
+                    <strong>Meta Marketing API &amp; Google Ads API</strong>
+                    <span class="pipe-status">SYNCED</span>
+                  </div>
+                  <p>Programmatic bid pacing, audience signals &amp; automated creative rotation.</p>
+                </div>
+
+                <div class="pipe-node">
+                  <div class="pipe-head">
+                    <strong>Real-time Lead Scoring</strong>
+                    <span class="pipe-status">ACTIVE</span>
+                  </div>
+                  <p>Instant intent scoring &amp; deduplication across web forms and ad leads.</p>
+                </div>
+
+                <div class="pipe-node">
+                  <div class="pipe-head">
+                    <strong>Full-funnel Attribution Engine</strong>
+                    <span class="pipe-status">99.4% MATCH</span>
+                  </div>
+                  <p>Server-side conversion tracking linking ad spend directly to closed CRM revenue.</p>
+                </div>
+              </div>
+
+              <div class="panel-stats">
+                <div class="p-stat">
+                  <span>API Latency</span>
+                  <strong>&lt;120ms</strong>
+                </div>
+                <div class="p-stat">
+                  <span>Lead Routing</span>
+                  <strong>Automated</strong>
+                </div>
+                <div class="p-stat">
+                  <span>Target Focus</span>
+                  <strong>High-ROI</strong>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Live Ads Showcase (3D Vertical Reel Theater) -->
+    <section class="section live-ads-section" id="live-ads">
+      <div class="container">
+        <div class="section-header-row reveal">
+          <div>
+            <span class="section-kicker">LIVE AD PRODUCTIONS • 9:16 REEL THEATER</span>
+            <h2 class="section-title">Live Campaigns Running On Feed.</h2>
+          </div>
+          <p class="section-desc max-w-md">
+            Real creative reels, hospitality films, and live event campaigns produced and deployed by Red Fox Ads. Click any ad for audio or fullscreen theater view.
+          </p>
+        </div>
+
+        <div class="live-ads-grid">
+          <!-- Live Ad 1: The Messy Door Cafe -->
+          <article class="live-ad-card reveal" data-tilt-max="6">
+            <div class="ad-frame-9x16">
+              <video
+                class="live-ad-video"
+                src="assets/ads/live-ad-1.mp4"
+                autoplay
+                muted
+                loop
+                playsinline
+                preload="metadata"
+              ></video>
+
+              <div class="ad-top-bar layer-3d-sm">
+                <span class="ad-live-pill"><span class="pulse-dot"></span>LIVE AD 01</span>
+                <span class="ad-duration">00:25 • 9:16</span>
+              </div>
+
+              <div class="ad-controls layer-3d-md">
+                <button type="button" class="ad-ctrl-btn ad-play-btn" aria-label="Pause or Play Ad 1" title="Play / Pause">⏸</button>
+                <button type="button" class="ad-ctrl-btn ad-sound-btn" aria-label="Toggle Sound Ad 1" title="Unmute / Mute">🔇</button>
+                <button
+                  type="button"
+                  class="ad-ctrl-btn ad-expand-btn"
+                  data-video="assets/ads/live-ad-1.mp4"
+                  data-title="The Messy Door Cafe — Brand & Culinary Ad Reel"
+                  data-meta="HOSPITALITY & F&B • 00:25 VERTICAL REEL"
+                  aria-label="Open Fullscreen Theater"
+                  title="Fullscreen Theater"
+                >⛶</button>
+              </div>
+            </div>
+
+            <div class="live-ad-info layer-3d-sm">
+              <div class="live-ad-meta">
+                <span>HOSPITALITY &amp; F&amp;B</span>
+                <span>META REELS AD</span>
+              </div>
+              <h3>The Messy Door Cafe</h3>
+              <p>Aesthetic café walkthrough, culinary close-ups, and high-retention brand storytelling reel.</p>
+            </div>
+          </article>
+
+          <!-- Live Ad 2: Poornima Group Live Concert -->
+          <article class="live-ad-card reveal" data-tilt-max="6">
+            <div class="ad-frame-9x16">
+              <video
+                class="live-ad-video"
+                src="assets/ads/live-ad-2.mp4"
+                autoplay
+                muted
+                loop
+                playsinline
+                preload="metadata"
+              ></video>
+
+              <div class="ad-top-bar layer-3d-sm">
+                <span class="ad-live-pill"><span class="pulse-dot"></span>LIVE AD 02</span>
+                <span class="ad-duration">00:39 • 9:16</span>
+              </div>
+
+              <div class="ad-controls layer-3d-md">
+                <button type="button" class="ad-ctrl-btn ad-play-btn" aria-label="Pause or Play Ad 2" title="Play / Pause">⏸</button>
+                <button type="button" class="ad-ctrl-btn ad-sound-btn" aria-label="Toggle Sound Ad 2" title="Unmute / Mute">🔇</button>
+                <button
+                  type="button"
+                  class="ad-ctrl-btn ad-expand-btn"
+                  data-video="assets/ads/live-ad-2.mp4"
+                  data-title="Poornima Group — Live Concert & Campus Fest Campaign"
+                  data-meta="EVENT & EDUCATION • 00:39 VERTICAL REEL"
+                  aria-label="Open Fullscreen Theater"
+                  title="Fullscreen Theater"
+                >⛶</button>
+              </div>
+            </div>
+
+            <div class="live-ad-info layer-3d-sm">
+              <div class="live-ad-meta">
+                <span>LIVE EVENT &amp; CAMPUS</span>
+                <span>BRAND AMPLIFICATION</span>
+              </div>
+              <h3>Poornima Group — Live Concert</h3>
+              <p>High-impact stage coverage, pyrotechnics, and crowd energy capturing mass youth engagement.</p>
+            </div>
+          </article>
+
+          <!-- Live Ad 3: Poornima University × TribeVibe -->
+          <article class="live-ad-card reveal" data-tilt-max="6">
+            <div class="ad-frame-9x16">
+              <video
+                class="live-ad-video"
+                src="assets/ads/live-ad-3.mp4"
+                autoplay
+                muted
+                loop
+                playsinline
+                preload="metadata"
+              ></video>
+
+              <div class="ad-top-bar layer-3d-sm">
+                <span class="ad-live-pill"><span class="pulse-dot"></span>LIVE AD 03</span>
+                <span class="ad-duration">00:21 • 9:16</span>
+              </div>
+
+              <div class="ad-controls layer-3d-md">
+                <button type="button" class="ad-ctrl-btn ad-play-btn" aria-label="Pause or Play Ad 3" title="Play / Pause">⏸</button>
+                <button type="button" class="ad-ctrl-btn ad-sound-btn" aria-label="Toggle Sound Ad 3" title="Unmute / Mute">🔇</button>
+                <button
+                  type="button"
+                  class="ad-ctrl-btn ad-expand-btn"
+                  data-video="assets/ads/live-ad-3.mp4"
+                  data-title="Poornima University × TribeVibe — Artist Night Reel"
+                  data-meta="CONCERT & ENTERTAINMENT • 00:21 VERTICAL REEL"
+                  aria-label="Open Fullscreen Theater"
+                  title="Fullscreen Theater"
+                >⛶</button>
+              </div>
+            </div>
+
+            <div class="live-ad-info layer-3d-sm">
+              <div class="live-ad-meta">
+                <span>ENTERTAINMENT &amp; FEST</span>
+                <span>SOCIAL MEDIA REEL</span>
+              </div>
+              <h3>Poornima University × TribeVibe</h3>
+              <p>Fast-cut dynamic transitions, CO2 stage drops, and beat-synced viral event recap reel.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section (Synced with meytria.in/#services) -->
+    <section class="section section-alt" id="services">
+      <div class="container">
+        <div class="section-header-row reveal">
+          <div>
+            <span class="section-kicker">CORE CAPABILITIES</span>
+            <h2 class="section-title">Technology Solutions That Drive Business Growth.</h2>
+          </div>
+          <p class="section-desc max-w-md">
+            We provide end-to-end technology, advertising, and automation services designed to help businesses innovate, operate efficiently, and scale confidently.
+          </p>
+        </div>
+
+        <div class="services-grid-8">
+          <!-- 01 / A -->
+          <article class="service-card reveal">
+            <div class="service-top">
+              <span class="service-num">01 / A</span>
+              <span class="service-arrow" aria-hidden="true">↗</span>
+            </div>
+            <h3>Artificial Intelligence &amp; Machine Learning</h3>
+            <p>We develop intelligent systems that automate processes, improve decision-making, and unlock new business opportunities.</p>
+            <div class="service-scope">
+              <span class="scope-label">KEY SCOPE</span>
+              <ul class="scope-list">
+                <li>AI-powered application development</li>
+                <li>Machine Learning solutions</li>
+                <li>AI integration and automation</li>
+                <li>Intelligent recommendation systems</li>
+                <li class="scope-more">+2 more capabilities</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- 02 / B -->
+          <article class="service-card reveal">
+            <div class="service-top">
+              <span class="service-num">02 / B</span>
+              <span class="service-arrow" aria-hidden="true">↗</span>
+            </div>
+            <h3>SaaS Product Development</h3>
+            <p>We help businesses transform ideas into scalable software-as-a-service products.</p>
+            <div class="service-scope">
+              <span class="scope-label">KEY SCOPE</span>
+              <ul class="scope-list">
+                <li>SaaS platform development</li>
+                <li>Multi-tenant architecture</li>
+                <li>Subscription and billing integration</li>
+                <li>Cloud-based applications</li>
+                <li class="scope-more">+2 more capabilities</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- 03 / C -->
+          <article class="service-card reveal">
+            <div class="service-top">
+              <span class="service-num">03 / C</span>
+              <span class="service-arrow" aria-hidden="true">↗</span>
+            </div>
+            <h3>Enterprise Software Development</h3>
+            <p>We build customized software solutions to streamline business operations and improve organizational productivity.</p>
+            <div class="service-scope">
+              <span class="scope-label">KEY SCOPE</span>
+              <ul class="scope-list">
+                <li>Enterprise management systems</li>
+                <li>CRM and ERP solutions</li>
+                <li>Custom business applications</li>
+                <li>Workflow management systems</li>
+                <li class="scope-more">+2 more capabilities</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- 04 / D -->
+          <article class="service-card reveal">
+            <div class="service-top">
+              <span class="service-num">04 / D</span>
+              <span class="service-arrow" aria-hidden="true">↗</span>
+            </div>
+            <h3>Web Application Development</h3>
+            <p>We create modern, responsive, secure, and scalable web applications.</p>
+            <div class="service-scope">
+              <span class="scope-label">KEY SCOPE</span>
+              <ul class="scope-list">
+                <li>Custom website development</li>
+                <li>Business web applications</li>
+                <li>Progressive Web Applications</li>
+                <li>E-commerce platforms</li>
+                <li class="scope-more">+2 more capabilities</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- 05 / E -->
+          <article class="service-card reveal">
+            <div class="service-top">
+              <span class="service-num">05 / E</span>
+              <span class="service-arrow" aria-hidden="true">↗</span>
+            </div>
+            <h3>Mobile Application Development</h3>
+            <p>We develop mobile experiences that connect businesses with their customers.</p>
+            <div class="service-scope">
+              <span class="scope-label">KEY SCOPE</span>
+              <ul class="scope-list">
+                <li>Android application development</li>
+                <li>Cross-platform applications</li>
+                <li>Mobile UI/UX design</li>
+                <li>API integration</li>
+                <li class="scope-more">+2 more capabilities</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- 06 / F (Highlighted Red Fox Core) -->
+          <article class="service-card service-card-featured reveal">
+            <div class="service-top">
+              <span class="service-num">06 / F • RED FOX CORE</span>
+              <span class="service-arrow" aria-hidden="true">↗</span>
+            </div>
+            <h3>Digital Marketing &amp; Advertising Solutions</h3>
+            <p>We help businesses strengthen their digital presence, generate leads, and build their brands.</p>
+            <div class="service-scope">
+              <span class="scope-label">KEY SCOPE</span>
+              <ul class="scope-list">
+                <li>Meta advertising</li>
+                <li>Google advertising</li>
+                <li>Search Engine Optimization</li>
+                <li>Performance marketing &amp; Branding</li>
+                <li class="scope-more">+3 more capabilities</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- 07 / G -->
+          <article class="service-card reveal">
+            <div class="service-top">
+              <span class="service-num">07 / G</span>
+              <span class="service-arrow" aria-hidden="true">↗</span>
+            </div>
+            <h3>Business Process Automation</h3>
+            <p>We help businesses reduce repetitive work and improve operational efficiency through intelligent automation.</p>
+            <div class="service-scope">
+              <span class="scope-label">KEY SCOPE</span>
+              <ul class="scope-list">
+                <li>Workflow automation</li>
+                <li>CRM automation</li>
+                <li>Business process optimization</li>
+                <li>Automated reporting</li>
+                <li class="scope-more">+2 more capabilities</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- 08 / H -->
+          <article class="service-card reveal">
+            <div class="service-top">
+              <span class="service-num">08 / H</span>
+              <span class="service-arrow" aria-hidden="true">↗</span>
+            </div>
+            <h3>Data &amp; Digital Transformation</h3>
+            <p>We enable businesses to use technology and data to make better decisions and improve performance.</p>
+            <div class="service-scope">
+              <span class="scope-label">KEY SCOPE</span>
+              <ul class="scope-list">
+                <li>Data analytics solutions</li>
+                <li>Business intelligence dashboards</li>
+                <li>Data visualization</li>
+                <li>Digital transformation consulting</li>
+                <li class="scope-more">+2 more capabilities</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Selected Work / Portfolio Section -->
+    <section class="section" id="work">
+      <div class="container">
+        <div class="section-header-row reveal">
+          <div>
+            <span class="section-kicker">SELECTED WORKS &amp; PORTFOLIO</span>
+            <h2 class="section-title">Works That Power Business Growth.</h2>
+          </div>
+
+          <div class="filter-tabs" role="tablist" aria-label="Filter Portfolio Projects">
+            <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All Works</button>
+            <button class="filter-btn" data-filter="Digital Marketing" role="tab" aria-selected="false">Digital Marketing</button>
+            <button class="filter-btn" data-filter="Automation" role="tab" aria-selected="false">Automation</button>
+            <button class="filter-btn" data-filter="AI & Machine Learning" role="tab" aria-selected="false">AI &amp; ML</button>
+            <button class="filter-btn" data-filter="SaaS & Apps" role="tab" aria-selected="false">SaaS &amp; Apps</button>
+          </div>
+        </div>
+
+        <div class="portfolio-grid" id="portfolioGrid">
+          <!-- Card 1: Red Fox Growth & Performance Suite -->
+          <article class="project-card project-card-highlight reveal" data-categories="Digital Marketing,Automation" data-project="red-fox-ads">
+            <div class="project-visual visual-veloura">
+              <div class="visual-badge">+220% Qualified Leads</div>
+              <div class="mockup-frame">
+                <div class="mockup-bar"><span></span><span></span><span></span></div>
+                <div class="mockup-content">
+                  <div class="mockup-tag">META &amp; GOOGLE API ENGINE</div>
+                  <div class="mockup-headline">Red Fox Growth Suite</div>
+                  <div class="mockup-chart">
+                    <span style="height: 34%"></span>
+                    <span style="height: 48%"></span>
+                    <span style="height: 67%"></span>
+                    <span style="height: 85%"></span>
+                    <span class="peak" style="height: 100%"></span>
+                  </div>
+                  <div class="mockup-foot">Full-Funnel Attribution + Lead Scoring</div>
+                </div>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span>DIGITAL MARKETING • AUTOMATION</span>
+                <span>MEDIA &amp; ADVERTISING</span>
+              </div>
+              <h3>Red Fox Growth &amp; Performance Suite</h3>
+              <p>High-precision digital marketing infrastructure optimizing Meta Ads, Google Ads, programmatic bidding, and CRM automated lead routing.</p>
+              <button class="case-link" type="button">
+                View Executive Summary
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+              </button>
+            </div>
+          </article>
+
+          <!-- Card 2: TRAK TWIN -->
+          <article class="project-card reveal" data-categories="AI & Machine Learning,SaaS & Apps" data-project="trak-twin">
+            <div class="project-visual visual-kinetix">
+              <div class="visual-badge">98.4% AI Match</div>
+              <div class="mockup-brand-stage">
+                <div class="brand-swatch swatch-1"></div>
+                <div class="brand-swatch swatch-2"></div>
+                <div class="brand-card-demo dark">
+                  <span class="demo-mark">TT</span>
+                  <span class="demo-name">TRAK TWIN</span>
+                  <span class="demo-sub">AI TRAVEL COMPANION PLATFORM</span>
+                </div>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span>AI &amp; ML • SAAS • MOBILE</span>
+                <span>TRAVEL &amp; HOSPITALITY</span>
+              </div>
+              <h3>TRAK TWIN — Find Your Travel Twin</h3>
+              <p>Flagship digital travel platform connecting solo travelers with compatible companions via AI compatibility scoring and collaborative trip boards.</p>
+              <button class="case-link" type="button">
+                View Executive Summary
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+              </button>
+            </div>
+          </article>
+
+          <!-- Card 3: OmniPulse AI -->
+          <article class="project-card reveal" data-categories="AI & Machine Learning,SaaS & Apps" data-project="omnipulse-ai">
+            <div class="project-visual visual-aura">
+              <div class="visual-badge">3.4x Conversion Lift</div>
+              <div class="mockup-frame">
+                <div class="mockup-bar"><span></span><span></span><span></span></div>
+                <div class="mockup-content">
+                  <div class="mockup-tag">RECSYS + CONVERSATIONAL AI</div>
+                  <div class="mockup-headline">OmniPulse AI Engine</div>
+                  <div class="mockup-progress">
+                    <div class="prog-row"><span>Conversion Uplift</span><span>3.4x</span></div>
+                    <div class="prog-track"><div class="prog-fill" style="width: 90%"></div></div>
+                  </div>
+                  <div class="mockup-foot">PyTorch • Next.js • FastAPI • Redis</div>
+                </div>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span>AI &amp; ML • SAAS PRODUCTS</span>
+                <span>RETAIL &amp; E-COMMERCE</span>
+              </div>
+              <h3>OmniPulse Conversational AI &amp; Recommendation</h3>
+              <p>AI-driven personalization platform processing real-time consumer intent for dynamic product recommendations and autonomous chat.</p>
+              <button class="case-link" type="button">
+                View Executive Summary
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+              </button>
+            </div>
+          </article>
+
+          <!-- Card 4: ApexCloud ERP -->
+          <article class="project-card reveal" data-categories="Automation,SaaS & Apps" data-project="enterprise-erp">
+            <div class="project-visual visual-nova">
+              <div class="visual-badge">+45% Efficiency</div>
+              <div class="mockup-billboard">
+                <div class="billboard-frame">
+                  <span class="bb-kicker">ENTERPRISE SOFTWARE</span>
+                  <div class="bb-title">APEXCLOUD ERP ENGINE</div>
+                  <span class="bb-brand">MULTI-TENANT CLOUD OPS</span>
+                </div>
+                <div class="billboard-pole"></div>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span>ENTERPRISE • AUTOMATION</span>
+                <span>LOGISTICS</span>
+              </div>
+              <h3>ApexCloud ERP &amp; Operations Engine</h3>
+              <p>End-to-end custom enterprise management system with multi-tenant architecture, automated workflow routing, and ERP integration.</p>
+              <button class="case-link" type="button">
+                View Executive Summary
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+              </button>
+            </div>
+          </article>
+
+          <!-- Card 5: FinStream Pay -->
+          <article class="project-card reveal" data-categories="SaaS & Apps" data-project="finstream-pay">
+            <div class="project-visual visual-finpulse">
+              <div class="visual-badge">99.99% Uptime</div>
+              <div class="mockup-frame">
+                <div class="mockup-bar"><span></span><span></span><span></span></div>
+                <div class="mockup-content">
+                  <div class="mockup-tag">MOBILE BANKING CORE</div>
+                  <div class="mockup-headline">FinStream Settlements</div>
+                  <div class="mockup-progress">
+                    <div class="prog-row"><span>Transaction Reliability</span><span>99.99%</span></div>
+                    <div class="prog-track"><div class="prog-fill" style="width: 99%"></div></div>
+                  </div>
+                  <div class="mockup-foot">PCI-DSS Compliant • Fraud Detection</div>
+                </div>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span>WEB &amp; MOBILE APPS</span>
+                <span>FINTECH</span>
+              </div>
+              <h3>FinStream Mobile Banking &amp; Settlements</h3>
+              <p>Cross-platform mobile application and banking core engineered for sub-second transfers, biometric auth, and compliance.</p>
+              <button class="case-link" type="button">
+                View Executive Summary
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+              </button>
+            </div>
+          </article>
+
+          <!-- Card 6: AutoFlow RPA -->
+          <article class="project-card reveal" data-categories="Automation" data-project="autoflow-rpa">
+            <div class="project-visual visual-monarch">
+              <div class="visual-badge">14,000+ Hrs Saved</div>
+              <div class="mockup-brand-stage">
+                <div class="audio-wave" aria-hidden="true">
+                  <span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+                </div>
+                <div class="brand-card-demo dark">
+                  <span class="demo-mark">AF</span>
+                  <span class="demo-name">AUTOFLOW RPA</span>
+                  <span class="demo-sub">SMART WORKFLOW AUTOMATION</span>
+                </div>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span>AUTOMATION • ENTERPRISE</span>
+                <span>SERVICES</span>
+              </div>
+              <h3>AutoFlow Intelligent Process Automation</h3>
+              <p>Robotic workflow automation platform connecting legacy CRMs, document OCR parsers, and scheduled financial audit reporting.</p>
+              <button class="case-link" type="button">
+                View Executive Summary
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Process Section (6-step methodology from meytria.in) -->
+    <section class="section section-alt" id="process">
+      <div class="container">
+        <div class="section-header-row reveal">
+          <div>
+            <span class="section-kicker">OUR DELIVERY PROCESS</span>
+            <h2 class="section-title">From Ideas to Intelligent Solutions.</h2>
+          </div>
+          <p class="section-desc max-w-md">
+            Our structured, phase-driven delivery methodology ensures transparency, speed, and engineering precision at every milestone.
+          </p>
+        </div>
+
+        <div class="process-grid-6">
+          <div class="process-step reveal">
+            <span class="step-num">01</span>
+            <h3>Discover</h3>
+            <p>We understand your business, objectives, challenges, and requirements.</p>
+          </div>
+          <div class="process-step reveal">
+            <span class="step-num">02</span>
+            <h3>Strategize</h3>
+            <p>We define the project scope, technology architecture, timeline, and execution strategy.</p>
+          </div>
+          <div class="process-step reveal">
+            <span class="step-num">03</span>
+            <h3>Design</h3>
+            <p>We create intuitive user experiences and scalable system designs.</p>
+          </div>
+          <div class="process-step reveal">
+            <span class="step-num">04</span>
+            <h3>Develop</h3>
+            <p>Our development process transforms concepts into functional digital solutions.</p>
+          </div>
+          <div class="process-step reveal">
+            <span class="step-num">05</span>
+            <h3>Test &amp; Optimize</h3>
+            <p>We evaluate performance, usability, security, and reliability.</p>
+          </div>
+          <div class="process-step reveal">
+            <span class="step-num">06</span>
+            <h3>Deploy &amp; Support</h3>
+            <p>We deploy the solution and provide ongoing technical support and improvements.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Technology Stack Section -->
+    <section class="section" id="tech">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">TECHNOLOGY &amp; INNOVATION</span>
+          <h2 class="section-title">Powered by Modern Technology.</h2>
+          <p class="section-desc">
+            We combine performance advertising APIs with modern software engineering to build reliable, scalable digital ecosystems.
+          </p>
+        </div>
+
+        <div class="tech-grid">
+          <div class="tech-card reveal">
+            <h3>Advertising &amp; Development</h3>
+            <div class="tech-tags">
+              <span>Meta Marketing API</span>
+              <span>Google Ads API</span>
+              <span>React.js</span>
+              <span>Next.js</span>
+              <span>TypeScript</span>
+              <span>React Native</span>
+              <span>Node.js</span>
+              <span>REST APIs</span>
+            </div>
+          </div>
+
+          <div class="tech-card reveal">
+            <h3>Cloud &amp; Infrastructure</h3>
+            <div class="tech-tags">
+              <span>Oracle Cloud Infrastructure</span>
+              <span>Vercel</span>
+              <span>Supabase</span>
+              <span>Cloud-based infrastructure</span>
+              <span>Database management</span>
+            </div>
+          </div>
+
+          <div class="tech-card reveal">
+            <h3>AI, Data &amp; Automation</h3>
+            <div class="tech-tags">
+              <span>Artificial Intelligence</span>
+              <span>Machine Learning</span>
+              <span>Data Analytics</span>
+              <span>CRM Automation</span>
+              <span>Full-Funnel Attribution</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact / Brief Section -->
+    <section class="section section-alt" id="contact">
+      <div class="container">
+        <div class="contact-wrapper reveal">
+          <div class="contact-info">
+            <span class="section-kicker">START A CONVERSATION</span>
+            <h2 class="section-title">Let's Turn Your Ideas Into Reality.</h2>
+            <p class="contact-copy">
+              Looking to launch a high-ROI ad engine, automate your CRM lead pipeline, or build custom software? Connect with Red Fox Ads &amp; IT Solution (a division of MEYTRIA TECHNOWAVE PRIVATE LIMITED).
+            </p>
+
+            <div class="contact-details">
+              <div class="detail-item">
+                <span class="detail-label">PARENT ORGANIZATION</span>
+                <strong>MEYTRIA TECHNOWAVE PRIVATE LIMITED</strong>
+              </div>
+              <div class="detail-item">
+                <span class="detail-label">OFFICIAL EMAIL</span>
+                <a href="mailto:meytriatechnowavepvtltd@gmail.com">meytriatechnowavepvtltd@gmail.com</a>
+              </div>
+              <div class="detail-item">
+                <span class="detail-label">REGISTERED &amp; CORPORATE OFFICE</span>
+                <span>Bhamashah Techno Hub, Sansthan Path, Jhalana Gram, Malviya Nagar, Jaipur, Rajasthan 302017, India</span>
+              </div>
+            </div>
+          </div>
+
+          <form class="contact-form" id="contactForm" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Full Name *</label>
+                <input type="text" id="name" name="name" placeholder="e.g. Kabir Mehta" required />
+              </div>
+              <div class="form-group">
+                <label for="email">Work Email *</label>
+                <input type="email" id="email" name="email" placeholder="kabir@company.com" required />
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="brand">Company / Website</label>
+                <input type="text" id="brand" name="brand" placeholder="https://yourbrand.com" />
+              </div>
+              <div class="form-group">
+                <label for="service">Service / Solution Needed</label>
+                <select id="service" name="service">
+                  <option value="Digital Marketing & Advertising Solutions">Digital Marketing &amp; Advertising Solutions</option>
+                  <option value="Red Fox Growth & Performance Suite">Red Fox Growth &amp; Performance Suite</option>
+                  <option value="AI & Machine Learning">Artificial Intelligence &amp; Machine Learning</option>
+                  <option value="SaaS Product Development">SaaS Product Development</option>
+                  <option value="Enterprise Software Development">Enterprise Software Development</option>
+                  <option value="Web Application Development">Web Application Development</option>
+                  <option value="Mobile Application Development">Mobile Application Development</option>
+                  <option value="Business Process Automation">Business Process Automation</option>
+                  <option value="Data & Digital Transformation">Data &amp; Digital Transformation</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label>Estimated Monthly Engagement / Budget</label>
+              <div class="budget-pills" role="radiogroup" aria-label="Monthly Budget">
+                <button type="button" class="budget-pill active" data-budget="₹2L – ₹5L">₹2L – ₹5L</button>
+                <button type="button" class="budget-pill" data-budget="₹5L – ₹15L">₹5L – ₹15L</button>
+                <button type="button" class="budget-pill" data-budget="₹15L – ₹40L">₹15L – ₹40L</button>
+                <button type="button" class="budget-pill" data-budget="Enterprise / Custom">Enterprise / Custom</button>
+              </div>
+              <input type="hidden" id="budget" name="budget" value="₹2L – ₹5L" />
+            </div>
+
+            <div class="form-group">
+              <label for="message">Project or Campaign Brief *</label>
+              <textarea id="message" name="message" rows="3" placeholder="Tell us about your Meta/Google Ads goals, CRM automation needs, or software requirements..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-lg btn-block">
+              Send Project Brief →
+            </button>
+            <p class="form-feedback" id="formFeedback" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <span class="brand-name-lg">RED FOX ADS &amp; IT SOLUTION</span>
+          <p>Performance Marketing, High-ROI Advertising &amp; IT Solutions Vertical — Powered by MEYTRIA TECHNOWAVE PRIVATE LIMITED.</p>
+        </div>
+        <div class="footer-links">
+          <div>
+            <h4>Navigation</h4>
+            <a href="#suite">Growth Suite</a>
+            <a href="#services">Services</a>
+            <a href="#work">Selected Works</a>
+            <a href="#process">Process</a>
+          </div>
+          <div>
+            <h4>Connect</h4>
+            <a href="#tech">Tech Stack</a>
+            <a href="#contact">Request Consultation</a>
+            <a href="mailto:meytriatechnowavepvtltd@gmail.com">Email Studio</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© <span id="year">2026</span> Red Fox Ads &amp; IT Solution • MEYTRIA TECHNOWAVE PRIVATE LIMITED.</span>
+        <a href="#hero" class="back-to-top">Back to Top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Case Study / Executive Summary Modal -->
+  <div class="modal-backdrop" id="caseModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-card">
+      <button class="modal-close" id="modalClose" aria-label="Close Case Study">✕</button>
+      <span class="modal-kicker" id="modalCategory">CASE STUDY</span>
+      <h3 class="modal-title" id="modalTitle">Project Title</h3>
+      <p class="modal-tagline" id="modalTagline"></p>
+
+      <div class="modal-metrics" id="modalMetrics"></div>
+
+      <div class="modal-sections">
+        <div>
+          <h4>Executive Summary</h4>
+          <p id="modalSummary"></p>
+        </div>
+        <div>
+          <h4>Key Features &amp; Deliverables</h4>
+          <ul class="modal-checklist" id="modalDeliverables"></ul>
+        </div>
+        <div>
+          <h4>Technologies Deployed</h4>
+          <div class="tech-pills" id="modalTech"></div>
+        </div>
+      </div>
+
+      <div class="modal-footer">
+        <a href="#contact" class="btn btn-primary" id="modalCta">Build a Similar Solution →</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Fullscreen Video Theater Modal -->
+  <div class="modal-backdrop" id="videoModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="videoModalTitle">
+    <div class="video-modal-card">
+      <button class="modal-close" id="videoModalClose" aria-label="Close Video Theater">✕</button>
+      <span class="modal-kicker" id="videoModalMeta">LIVE AD REEL</span>
+      <h3 class="video-modal-title" id="videoModalTitle">Ad Campaign</h3>
+      <div class="video-modal-stage">
+        <video id="videoModalPlayer" controls playsinline></video>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
